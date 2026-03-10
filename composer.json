@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/sanitizer-invoice",
+    "description": "Package sanitizer-invoice for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\SanitizerInvoice\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "league/commonmark": "^2.0",
+        "symfony/serializer": "^7.0",
+        "monolog/monolog": "^3.2.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6",
+        "phpstan/phpstan": "^1.0",
+        "vimeo/psalm": "^5.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
